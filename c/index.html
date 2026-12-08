@@ -23,7 +23,7 @@ header nav a.on{color:var(--txt);border-bottom:1px solid var(--gold);padding-bot
 .hero{position:relative;min-height:640px;background:url(../assets/hero-c.jpg) right center/auto 100% no-repeat;display:flex;align-items:center;padding:0}
 .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0,rgba(15,11,9,.9) 34%,rgba(15,11,9,0) 60%)}
 .hero .in{position:relative;max-width:560px;border-left:1px solid var(--line);padding-left:30px}
-.hero .logo{width:min(520px,100%);display:block;margin:0 0 18px -10px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.6))}
+.hero .logo{width:min(520px,calc(100vw - 94px));display:block;margin:0 0 18px -10px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.6))}
 .hero p{font-size:17px;color:#e3d6c8;max-width:420px;margin-bottom:28px}
 /* услуги */
 section{padding:80px 0}
@@ -54,7 +54,7 @@ footer img{height:50px;display:block;margin:0 auto 10px}
 @media(max-width:860px){
  header nav{display:none}
  .hero{min-height:auto;padding:330px 0 40px;background-size:auto 380px;background-position:72% top;align-items:flex-end}
- .hero .logo{width:88%}
+ .hero .logo{width:80vw}
  .hero:before{background:linear-gradient(0deg,var(--bg) 0,var(--bg) 40%,rgba(15,11,9,0) 75%)}
  .tiles{grid-template-columns:1fr 1fr}
  .about,.gal{grid-template-columns:1fr}
@@ -66,9 +66,9 @@ footer img{height:50px;display:block;margin:0 auto 10px}
 <body>
 <div id="intro"><video src="../assets/logo-intro.mp4" muted playsinline preload="auto"></video><button type="button">Пропустить</button></div>
 <div class="note">Макет дизайна, вариант C. Фото и тексты для примера, заменим на ваши работы</div>
-<div class="wrap"><header><img src="../assets/logo-3d.png" alt="Marina Zueva"><nav><a class="on" href="#">Главная</a><a href="#uslugi">Услуги</a><a href="#raboty">Работы</a><a href="#master">О мастере</a><a href="#zapis">Контакты</a></nav><a class="btn" href="#zapis">Записаться</a></header></div>
+<div class="wrap"><header><img src="../assets/logo-3d.png" data-3d alt="Marina Zueva"><nav><a class="on" href="#">Главная</a><a href="#uslugi">Услуги</a><a href="#raboty">Работы</a><a href="#master">О мастере</a><a href="#zapis">Контакты</a></nav><a class="btn" href="#zapis">Записаться</a></header></div>
 <section class="hero"><div class="wrap" style="width:100%"><div class="in">
- <img class="logo" src="../assets/logo-3d-angle.png" alt="Marina Zueva permanent makeup">
+ <img class="logo" src="../assets/logo-3d.png" data-3d alt="Marina Zueva permanent makeup">
  <p>Перманентный макияж для тех, кто хочет просыпаться уже красивой</p>
  <a class="btn fill" href="#zapis">Выбрать время</a>
 </div></div></section>
@@ -94,6 +94,7 @@ footer img{height:50px;display:block;margin:0 auto 10px}
  </div>
 </div></section>
 <div class="wrap" id="zapis"><div class="bar"><div><b>Запишитесь на консультацию</b><span>Первый шаг к красоте без ежедневного макияжа</span></div><a class="btn fill" href="#">Записаться</a></div></div>
-<footer><img src="../assets/logo-3d.png" alt="">Макет · Marina Zueva permanent makeup</footer>
+<footer><img src="../assets/logo-3d.png" data-3d alt="">Макет · Marina Zueva permanent makeup</footer>
 <script src="../assets/intro.js"></script>
+<script src="../assets/logo3d.js"></script>
 </body></html>

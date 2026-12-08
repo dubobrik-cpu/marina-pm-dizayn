@@ -2,6 +2,12 @@
 @font-face{font-family:Montserrat;src:url(fonts/montserrat.ttf) format("truetype");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant.ttf) format("truetype");font-weight:300 700;font-display:swap}
 @font-face{font-family:Forum;src:url(fonts/forum.ttf) format("truetype");font-weight:400;font-display:swap}
+/* вращающийся 3D-логотип поверх плоской картинки (как у Нади) */
+.logo3d{position:relative;display:inline-block;line-height:0;max-width:100%}
+.logo3d img{transition:opacity .6s ease}
+.logo3d model-viewer{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0;transition:opacity .6s ease;--poster-color:transparent;background:transparent}
+.logo3d.is-3d model-viewer{opacity:1}
+.logo3d.is-3d img{opacity:0}
 /* заставка с 3D-логотипом при открытии сайта */
 #intro{position:fixed;inset:0;z-index:999;background:#000;display:grid;place-items:center;transition:opacity .9s ease}
 #intro video{width:min(92vw,86vh);height:auto;display:block;-webkit-mask-image:radial-gradient(closest-side,#000 62%,transparent 100%);mask-image:radial-gradient(closest-side,#000 62%,transparent 100%)}

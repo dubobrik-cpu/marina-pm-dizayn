@@ -20,7 +20,7 @@ nav a{color:var(--mute);text-decoration:none;font-size:13px;letter-spacing:.12em
 .hero{position:relative;min-height:640px;display:grid;grid-template-columns:1.05fr 1fr;align-items:center;overflow:hidden}
 .hero .photo{position:absolute;right:0;top:0;bottom:0;width:62%;background:url(../assets/hero-a.jpg) 70% center/cover;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 35%,#000 88%,transparent 100%),linear-gradient(0deg,transparent 0,#000 18%,#000 82%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 35%,#000 88%,transparent 100%),linear-gradient(0deg,transparent 0,#000 18%,#000 82%,transparent 100%);mask-composite:intersect}
 .hero .left{position:relative;z-index:2;padding:40px 0}
-.intro{width:100%;max-width:540px;display:block;margin:0 0 26px;filter:drop-shadow(0 14px 30px rgba(0,0,0,.55))}
+.intro{width:min(540px,calc(100vw - 56px));display:block;margin:0 0 26px;filter:drop-shadow(0 14px 30px rgba(0,0,0,.55))}
 .hero p.sub{color:var(--txt);font-size:18px;max-width:430px;margin:6px 0 28px}
 .tag{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
 /* блоки */
@@ -63,11 +63,11 @@ footer p{color:var(--mute);font-size:12px;margin-top:10px}
 <div id="intro"><video src="../assets/logo-intro.mp4" muted playsinline preload="auto"></video><button type="button">Пропустить</button></div>
 <div class="note">Макет дизайна, вариант A. Фото и тексты для примера, заменим на ваши работы</div>
 <div class="wrap">
-<header><img src="../assets/logo-3d.png" alt="Marina Zueva permanent makeup"><nav><a href="#uslugi">Услуги</a><a href="#raboty">Работы</a><a href="#kak">Как проходит</a><a href="#zapis">Запись</a></nav></header>
+<header><img src="../assets/logo-3d.png" data-3d alt="Marina Zueva permanent makeup"><nav><a href="#uslugi">Услуги</a><a href="#raboty">Работы</a><a href="#kak">Как проходит</a><a href="#zapis">Запись</a></nav></header>
 <div class="hero">
  <div class="photo"></div>
  <div class="left">
-  <img class="intro" src="../assets/logo-3d.png" alt="Marina Zueva permanent makeup">
+  <img class="intro" src="../assets/logo-3d.png" data-3d alt="Marina Zueva permanent makeup">
   <div class="tag">Перманентный макияж</div>
   <p class="sub">Брови, губы и веки, которые выглядят естественно и не требуют макияжа каждое утро</p>
   <a class="btn" href="#zapis">Записаться</a>
@@ -105,6 +105,7 @@ footer p{color:var(--mute);font-size:12px;margin-top:10px}
  <p>Ответим на вопросы и подберём время, которое вам удобно</p>
  <a class="btn" href="#">Записаться</a>
 </div></section>
-<footer><img src="../assets/logo-3d.png" alt=""><p>Макет. Контакты и адрес появятся после согласования</p></footer>
+<footer><img src="../assets/logo-3d.png" data-3d alt=""><p>Макет. Контакты и адрес появятся после согласования</p></footer>
 <script src="../assets/intro.js"></script>
+<script src="../assets/logo3d.js"></script>
 </body></html>
