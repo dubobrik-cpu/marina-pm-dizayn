@@ -1,0 +1,9 @@
+@font-face{font-family:Oswald;src:url(fonts/oswald.ttf) format("truetype");font-weight:200 700;font-display:swap}
+@font-face{font-family:Montserrat;src:url(fonts/montserrat.ttf) format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant.ttf) format("truetype");font-weight:300 700;font-display:swap}
+@font-face{font-family:Forum;src:url(fonts/forum.ttf) format("truetype");font-weight:400;font-display:swap}
+/* заставка с 3D-логотипом при открытии сайта */
+#intro{position:fixed;inset:0;z-index:999;background:#000;display:grid;place-items:center;transition:opacity .9s ease}
+#intro video{width:min(92vw,86vh);height:auto;display:block;-webkit-mask-image:radial-gradient(closest-side,#000 62%,transparent 100%);mask-image:radial-gradient(closest-side,#000 62%,transparent 100%)}
+#intro button{position:absolute;right:22px;bottom:22px;background:none;border:1px solid rgba(255,255,255,.35);color:#ddd;font:12px/1 Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:10px 16px;border-radius:30px;cursor:pointer}
+#intro.hide{opacity:0;pointer-events:none}
