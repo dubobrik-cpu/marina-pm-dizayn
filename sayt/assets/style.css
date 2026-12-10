@@ -1,0 +1,179 @@
+/* Сайт Марины Зуевой, стиль варианта B: чёрный, беж, золото */
+:root{--black:#0c0b0a;--beige:#e9dccb;--sand:#c9a77f;--ink:#1d1814;--mute:#8d8174}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:#efe7dc;font:300 15px/1.65 Montserrat,sans-serif}
+a{color:inherit}
+.wrap{max-width:1180px;margin:auto;padding:0 32px}
+h1,h2{font-family:"Cormorant Garamond",serif;font-weight:400;text-transform:uppercase;line-height:.95;letter-spacing:.01em}
+.small{font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+.btn{display:inline-flex;gap:14px;align-items:center;padding:15px 28px;background:var(--sand);color:var(--ink);font-size:12px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;font-weight:500;transition:filter .2s}
+.btn:hover{filter:brightness(1.08)}
+.btn:after{content:"↗";font-size:14px}
+.btn.dark{background:var(--ink);color:#efe7dc}
+.btn.ghost{background:transparent;color:#efe7dc;border:1px solid #d9cfc2}
+/* шапка и первый экран */
+.top{position:relative}
+header{position:absolute;left:0;right:0;top:26px;z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+header .brand img{height:40px;display:block}
+header nav a{color:#d9cfc2;text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin:0 11px;white-space:nowrap}
+header nav a:hover{color:#fff}
+header .book{border:1px solid #d9cfc2;padding:10px 18px;color:#efe7dc;text-decoration:none;font-size:12px;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap}
+.hero{position:relative;min-height:760px;background:#000 url(hero-b.jpg) 85% center/cover;display:flex;align-items:center;padding-top:60px}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000 0,rgba(0,0,0,.85) 32%,rgba(0,0,0,0) 64%)}
+.hero .wrap{position:relative;width:100%}
+.hero .intro{width:min(460px,80vw);display:block;margin:0 0 30px;filter:drop-shadow(0 14px 30px rgba(0,0,0,.6))}
+.hero h1{font-size:clamp(36px,4.6vw,60px);max-width:600px}
+.hero .line{width:64px;height:1px;background:var(--sand);margin:26px 0}
+.hero p{max-width:400px;color:#d9cfc2;margin-bottom:30px}
+.seal{position:absolute;right:6%;bottom:60px;width:150px;height:150px;border:1px solid rgba(217,200,170,.55);border-radius:50%;display:grid;place-items:center}
+.seal img{width:110px}
+/* бежевые блоки */
+.beige{background:var(--beige);color:var(--ink);padding:96px 0}
+.beige .small{color:#8c6f50}
+.beige h2{font-size:clamp(40px,4.6vw,62px);margin:14px 0 22px}
+.beige p{color:#5b5046;max-width:330px;margin-bottom:28px}
+.beige .grid{display:grid;grid-template-columns:.9fr 2fr;gap:48px;align-items:start}
+.zones{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.zone{display:flex;flex-direction:column;justify-content:space-between;min-height:300px;padding:28px 26px;background:linear-gradient(160deg,#f3e9dc,#dcc8ad);text-decoration:none;border-left:1px solid #b9a283;transition:transform .25s}
+.zone:hover{transform:translateY(-4px)}
+.zone i{font-style:normal;font-family:"Cormorant Garamond",serif;font-size:64px;line-height:1;color:#a8875f}
+.zone h3{display:block;font-family:"Cormorant Garamond",serif;font-weight:400;font-size:38px;text-transform:uppercase;margin-top:auto}
+.zone span{white-space:nowrap;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#7a6a5a;margin-top:10px}
+.zone span:after{content:" ↗"}
+.about{display:grid;grid-template-columns:.9fr 2fr;gap:48px;align-items:start}
+.principles{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.principles li{border-left:1px solid #b9a283;padding:6px 0 6px 18px}
+.principles i{display:block;font-style:normal;font-size:24px;color:#a8875f;margin-bottom:12px}
+.principles h3{display:block;font-weight:500;letter-spacing:.16em;text-transform:uppercase;font-size:13px;margin-bottom:8px}
+.principles span{color:#5b5046}
+/* тёмные блоки */
+.dark-sec{display:grid;grid-template-columns:1fr 1.2fr;min-height:540px}
+.dark-sec .txt{padding:90px 60px 80px max(32px,calc((100vw - 1180px)/2 + 32px))}
+.dark-sec h2{font-size:clamp(40px,4.6vw,60px);margin:14px 0 22px}
+.dark-sec .small{color:var(--sand)}
+.dark-sec p{color:#b7ab9c;max-width:360px;margin-bottom:30px}
+.dark-sec .pic{background:#050505;display:grid;place-items:center;position:relative;overflow:hidden}
+.dark-sec .pic img{width:82%;max-width:620px;position:relative;z-index:1;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
+.dark-sec .pic:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,rgba(201,167,127,.18),transparent 60%)}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+footer{border-top:1px solid #2a2622;padding:26px 0;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#8d8174}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:center}
+footer a{text-decoration:none;color:#b7ab9c}
+@media(max-width:900px){
+ header nav{display:none}
+ header .brand img{height:34px}
+ .hero{min-height:780px;background-position:70% top;background-size:auto 520px;align-items:flex-end;padding:0 0 50px}
+ .hero .intro{width:78vw;margin-bottom:22px}
+ .hero h1{font-size:34px}
+ .hero:before{background:linear-gradient(0deg,#000 0,rgba(0,0,0,.8) 48%,rgba(0,0,0,.1) 82%)}
+ .seal{display:none}
+ .beige{padding:70px 0}
+ .beige .grid,.about,.dark-sec{grid-template-columns:1fr}
+ .zones,.principles{grid-template-columns:1fr}
+ .zone{min-height:150px;flex-direction:row;align-items:flex-end;gap:18px}
+ .zone i{font-size:44px}
+ .zone h3{margin-top:0;font-size:32px}
+ .zone span{margin-left:auto}
+ .dark-sec .txt{padding:64px 32px}
+ .dark-sec .pic{display:none}
+ .wrap{padding:0 22px}
+}
+/* SEO-версия: адрес, как найти, контакты */
+.zone h3{font-size:30px;line-height:1.02}
+.beige p + p{margin-top:-14px}
+.hero .addr{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--sand);margin:-14px 0 30px}
+.find{grid-template-columns:1fr 1.1fr}
+.find address{font-style:normal;font-family:"Cormorant Garamond",serif;font-size:30px;line-height:1.15;color:#efe7dc;margin-bottom:14px}
+.find address span{display:block;font-family:Montserrat,sans-serif;font-size:13px;line-height:1.6;color:#b7ab9c;margin-top:8px}
+.find .door{color:var(--sand);font-weight:400;margin-bottom:22px}
+.route{margin:0 0 22px 18px;color:#b7ab9c;max-width:420px}
+.route li{margin-bottom:6px;padding-left:4px}
+.find .note{font-size:13px;border-left:1px solid var(--sand);padding-left:14px;color:#cbbfae}
+.find .media{background:#050505;display:grid;grid-template-columns:auto 1fr;gap:18px;padding:60px max(32px,calc((100vw - 1180px)/2 + 32px)) 60px 32px;align-items:stretch}
+.vid{margin:0}
+.vid video{display:block;width:250px;height:auto;aspect-ratio:9/16;background:#000;border:1px solid #2a2622}
+.vid figcaption{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#8d8174;margin-top:8px}
+.map{min-height:420px;border:1px solid #2a2622;filter:grayscale(.35) contrast(1.05)}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+.book-grid{display:grid;grid-template-columns:.9fr 2fr;gap:48px;align-items:start}
+.contacts{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.contacts a,.contacts div{display:block;height:100%;padding:20px 22px;border:1px solid #c9b597;text-decoration:none;transition:background .2s}
+.contacts a:hover{background:#f3e9dc}
+.contacts b{display:block;font-weight:500;letter-spacing:.16em;text-transform:uppercase;font-size:13px}
+.contacts span{color:#5b5046;font-size:14px}
+footer .wrap span+span:before{content:"";}
+@media(max-width:900px){
+ .zone h3{font-size:26px;flex:1}
+ .zone span{display:none}
+ .zone{min-height:120px;align-items:center}
+ .zone h3:after{content:" ↗";font-size:18px;color:#a8875f}
+ .find{grid-template-columns:1fr}
+ .find .media{display:grid;grid-template-columns:1fr;padding:0 22px 56px}
+ .vid video{width:100%;max-width:320px;margin:auto}
+ .vid figcaption{text-align:center}
+ .map,.map iframe{min-height:320px}
+ .book-grid{grid-template-columns:1fr;gap:28px}
+ .contacts{grid-template-columns:1fr 1fr}
+ .find address{font-size:26px}
+}
+.map{min-height:0;border:0;filter:none;margin:0}
+.map img{display:block;width:100%;height:auto;border:1px solid #2a2622}
+.map figcaption{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#8d8174;margin-top:8px}
+.find .media{align-items:start}
+@media(max-width:900px){.map img{max-width:420px;margin:auto}.map figcaption{text-align:center}}
+@media(max-width:900px){.contacts a,.contacts div{padding:16px 14px}.contacts span{font-size:13px;white-space:nowrap}}
+/* данные из ВК: техники, переделка, противопоказания, цены, регалии */
+.zone em{font-style:normal;font-size:13px;line-height:1.45;color:#5b5046;margin-top:10px}
+.redo{margin-top:56px;padding-top:34px;border-top:1px solid #c9b597;display:grid;grid-template-columns:.9fr 2fr;gap:48px}
+.redo h3{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:32px;text-transform:uppercase;line-height:1}
+.redo p{max-width:none;margin:0}
+.contra{margin-top:34px;border:1px solid #c9b597;padding:0}
+.contra summary{cursor:pointer;list-style:none;padding:18px 24px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+.contra summary::-webkit-details-marker{display:none}
+.contra summary:after{content:" +";color:#a8875f}
+.contra[open] summary:after{content:" −"}
+.contra .cols{display:grid;grid-template-columns:1fr 1fr;gap:30px;padding:0 24px 24px}
+.contra h4{font-weight:500;font-size:13px;letter-spacing:.08em;margin-bottom:10px}
+.contra ul{margin-left:18px;color:#5b5046;font-size:14px}
+.contra li{margin-bottom:4px}
+#shugaring .price{background:#050505;padding:80px max(32px,calc((100vw - 1180px)/2 + 32px)) 70px 48px;display:flex;flex-direction:column;justify-content:center}
+.price h3{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:32px;text-transform:uppercase;margin-bottom:20px;color:#efe7dc}
+.price table{width:100%;max-width:560px;border-collapse:collapse}
+.price td{padding:11px 0;border-bottom:1px solid #2a2622;color:#cbbfae;font-size:14px}
+.price td+td{text-align:right;white-space:nowrap;color:var(--sand);padding-left:16px}
+.price .sub td{color:#8d8174;font-size:11px;letter-spacing:.18em;text-transform:uppercase;padding-top:22px}
+.facts{list-style:none;margin-top:8px}
+.facts li{padding:9px 0;border-top:1px solid #c9b597;color:#5b5046;font-size:14px}
+.facts b{color:var(--ink);font-weight:500}
+.facts a{color:#8c6f50}
+@media(max-width:900px){
+ .zone{flex-direction:column;align-items:flex-start;min-height:0;gap:4px}
+ .zone em{margin-top:2px}
+ .redo{grid-template-columns:1fr;gap:14px;margin-top:40px}
+ .contra .cols{grid-template-columns:1fr}
+ .contra summary{padding:16px 18px;letter-spacing:.08em}
+ #shugaring .price{padding:0 22px 60px}
+}
+@media(max-width:900px){.zone h3{flex:none}}
+.contra{max-width:1116px;margin:34px auto 0;width:calc(100% - 64px)}
+.zones .zone h3{font-size:27px}
+@media(max-width:900px){.contra{width:calc(100% - 44px)}.zones .zone h3{font-size:26px}}
+.zones{grid-template-columns:repeat(3,minmax(0,1fr))}
+.redo{border-top:0;background:linear-gradient(#c9b597,#c9b597) 32px 0/calc(100% - 64px) 1px no-repeat}
+@media(max-width:900px){.zones{grid-template-columns:1fr}.redo{background-position:22px 0;background-size:calc(100% - 44px) 1px}}
+/* 10.12 цены перманента: 4 карточки и таблица */
+.zones{grid-template-columns:repeat(2,minmax(0,1fr))}
+.zone{min-height:230px}
+.zone .cost{display:block;font-family:"Cormorant Garamond",serif;font-weight:500;font-size:26px;color:#7a5c38;margin-top:12px}
+.perm-price{margin-top:56px}
+.perm-price h3{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:32px;text-transform:uppercase;margin-bottom:16px;color:var(--ink)}
+.perm-price table{width:100%;max-width:760px;border-collapse:collapse}
+.perm-price td{padding:11px 0;border-bottom:1px solid #cdb99d;color:#3b322a;font-size:15px}
+.perm-price td+td{text-align:right;white-space:nowrap;color:#7a5c38;font-weight:500;padding-left:16px}
+.perm-price .sub td{color:#8d7a63;font-size:11px;letter-spacing:.18em;text-transform:uppercase;padding-top:22px;font-weight:400}
+.perm-price .note{margin-top:14px;font-size:13px;color:#5b5046}
+@media(max-width:900px){.zones{grid-template-columns:1fr}.zone{min-height:0}.zone .cost{font-size:22px;margin-top:6px}.perm-price{width:calc(100% - 44px);margin-top:40px}.perm-price td{font-size:14px}}
+@media(max-width:900px){.perm-price h3{font-size:26px;line-height:1.15}}
+.perm-price h3{line-height:1.15}
