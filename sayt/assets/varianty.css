@@ -1,0 +1,52 @@
+/* 12.12 варианты для Марины: ?v=1 / ?v=2 / ?v=3. Без параметра сайт прежний */
+@font-face{font-family:Lora;src:url(fonts/new/lora.ttf) format("truetype");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url(fonts/new/playfair.ttf) format("truetype");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Marck Script";src:url(fonts/new/marck.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/new/nunito.ttf) format("truetype");font-weight:200 1000;font-display:swap}
+
+/* ---------- общее для всех вариантов: цены и кнопки ярче, мягкие углы */
+html.nv{--gold-hi:linear-gradient(135deg,#f7df9c 0%,#dcab52 42%,#b9862f 68%,#f2d283 100%);
+ --gold-lo:linear-gradient(135deg,#c08a2e 0%,#8f5f16 55%,#b8862f 100%)}
+html.nv h1,html.nv h2,html.nv .zone h3,html.nv .redo h3,html.nv .price h3,html.nv .perm-price h3{text-transform:none;letter-spacing:0}
+html.nv h1,html.nv h2{line-height:1.08}
+html.nv .btn{background:var(--gold-hi);color:#241b10;border-radius:40px;font-weight:600;box-shadow:0 6px 22px rgba(201,150,63,.35)}
+html.nv .btn.dark{background:var(--gold-lo);color:#fff8ec}
+html.nv header .book{border:0;background:var(--gold-hi);color:#241b10;border-radius:40px;font-weight:600}
+html.nv .zone .cost{font-size:36px;font-weight:700;line-height:1;margin-top:16px;background:var(--gold-lo);-webkit-background-clip:text;background-clip:text;color:transparent}
+html.nv .zone span{display:inline-block!important;align-self:flex-start;margin-top:16px;padding:10px 20px;border-radius:40px;background:var(--gold-lo);color:#fff8ec;font-weight:600;font-size:11px}
+html.nv .zone span:after{content:" →"}
+html.nv .zone h3:after{content:none!important}
+html.nv .perm-price td+td{font-size:19px;font-weight:700;color:#8f5f16}
+html.nv .price td+td{font-size:18px;font-weight:700;background:var(--gold-hi);-webkit-background-clip:text;background-clip:text;color:transparent}
+html.nv .perm-price td,html.nv .price td{font-size:15px}
+@media(max-width:900px){
+ html.nv .zone{flex-direction:column!important;align-items:flex-start!important}
+ html.nv .zone .cost{font-size:32px;margin-top:10px}
+ html.nv .perm-price td+td,html.nv .price td+td{font-size:17px}}
+
+/* ---------- 1. Мягкая классика: Lora, строчные буквы, круглые засечки */
+html.v1 h1,html.v1 h2,html.v1 .zone h3,html.v1 .redo h3,html.v1 .price h3,html.v1 .perm-price h3,html.v1 .find address,html.v1 .zone i{font-family:Lora,serif;font-weight:500}
+html.v1 h1{font-size:clamp(38px,5vw,64px)}
+html.v1 .zone h3{font-size:30px}
+
+/* ---------- 2. С росчерком: Playfair Display + рукописные акценты Marck Script */
+html.v2 h1,html.v2 h2,html.v2 .zone h3,html.v2 .redo h3,html.v2 .price h3,html.v2 .perm-price h3,html.v2 .find address{font-family:"Playfair Display",serif;font-weight:400}
+html.v2 h1{font-size:clamp(38px,5vw,64px)}
+html.v2 .zone h3{font-size:30px}
+html.v2 .small{font-family:"Marck Script",cursive;text-transform:none;letter-spacing:0;font-size:24px;color:#b8862f}
+html.v2 .dark-sec .small{color:#e2bb6e}
+html.v2 .zone i{font-family:"Marck Script",cursive;font-size:48px;color:#b8862f}
+
+/* ---------- 3. Округлая: Nunito, мягкий шрифт без засечек */
+html.v3 h1,html.v3 h2,html.v3 .zone h3,html.v3 .redo h3,html.v3 .price h3,html.v3 .perm-price h3,html.v3 .find address,html.v3 .zone i{font-family:Nunito,sans-serif;font-weight:300}
+html.v3 h1{font-size:clamp(36px,4.6vw,60px)}
+html.v3 .zone h3{font-size:28px;font-weight:400}
+html.v3 .zone i{font-weight:200}
+html.v3 body{font-family:Nunito,sans-serif}
+
+/* плашка с номером варианта */
+#vbadge{position:fixed;left:12px;bottom:12px;z-index:50;background:#0c0b0acc;color:#f2d283;border:1px solid #c9a77f;border-radius:20px;padding:7px 14px;font:600 12px/1 Montserrat,sans-serif;letter-spacing:.08em}
+/* цены в карточках шрифтом варианта, цифры ровные */
+html.v1 .zone .cost{font-family:Lora,serif;font-variant-numeric:lining-nums}
+html.v2 .zone .cost{font-family:"Playfair Display",serif;font-variant-numeric:lining-nums}
+html.v3 .zone .cost{font-family:Nunito,sans-serif;font-weight:800}
