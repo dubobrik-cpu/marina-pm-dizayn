@@ -1,4 +1,5 @@
-/* 12.12 три варианта для Марины: ?v=1 / ?v=2 / ?v=3. Без параметра сайт прежний.
+/* 12.12 Марина выбрала вариант 1: он включён всегда (class="nv v1" в html). Правила v2/v3 оставлены на случай смешивания
+   Было: три варианта ?v=1 / ?v=2 / ?v=3
    Каждый вариант отличается всем: шрифт, кнопки, цены, названия групп в ценах, текст блоков */
 @font-face{font-family:Lora;src:url(fonts/new/lora.ttf) format("truetype");font-weight:400 700;font-style:normal;font-display:swap}
 @font-face{font-family:"Playfair Display";src:url(fonts/new/playfair.ttf) format("truetype");font-weight:400 900;font-display:swap}
