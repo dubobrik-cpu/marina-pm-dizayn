@@ -14,6 +14,9 @@
 <link rel="stylesheet" href="assets/style.css">
 <link rel="stylesheet" href="assets/varianty.css">
 <link rel="stylesheet" href="assets/raboty.css">
+<link rel="stylesheet" href="assets/oblozhka.css">
+<script>/* 13.12 варианты главного фото: ?oblozhka=1..5 */(function(){var m=location.search.match(/[?&]oblozhka=([1-5])/),n=m?m[1]:'1',c=document.documentElement.classList;c.add('ob'+n);if(n!=='1')c.add('ob-arka');
+if(m)document.addEventListener('DOMContentLoaded',function(){var d=document.createElement('div');d.className='ob-plashka';d.innerHTML='Главное фото:';for(var i=1;i<=5;i++){var a=document.createElement('a');a.href='?oblozhka='+i;a.textContent=i;if(String(i)===n)a.className='on';d.appendChild(a)}document.body.appendChild(d)})})()</script>
 <script src="assets/knopki.js" defer></script>
 <script src="assets/raboty.js" defer></script>
 <script type="application/ld+json">
@@ -50,7 +53,7 @@
 <header><div class="wrap"><a href="#" class="brand"><img src="assets/logo-3d.png" data-3d alt="Марина Зуева, перманентный макияж в Кирове" width="200" height="52"></a>
  <nav aria-label="Разделы"><a href="#permanent">Перманент</a><a href="#raboty">Работы</a><a href="#shugaring">Шугаринг</a><a href="#o-mastere">О мастере</a><a href="#kak-nayti">Как найти</a></nav>
  <a class="book" href="#zapis">Записаться</a></div></header>
-<section class="hero"><div class="wrap">
+<section class="hero"><figure class="arka" role="img" aria-label="Марина Зуева, мастер перманентного макияжа и шугаринга в Кирове"><figcaption>Марина Зуева<span>мастер перманентного макияжа и шугаринга</span></figcaption></figure><div class="wrap">
  <img class="intro" src="assets/logo-3d.png" data-3d alt="" width="460" height="120">
  <h1>Перманентный макияж<br>и шугаринг в&nbsp;Кирове</h1>
  <div class="line"></div>

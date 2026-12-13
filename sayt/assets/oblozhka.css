@@ -1,0 +1,33 @@
+/* 13.12 Варианты главного фото для выбора Марины: ?oblozhka=1..5 (без параметра = 1). После выбора оставить один */
+.arka{display:none}
+/* 1: IMG_4288 фоном на весь первый экран */
+html.ob1 .hero{background-image:url(oblozhka/fon-4288.jpg)}
+/* 2-5: фото в арке, как у Нади */
+html.ob2 .arka{background-image:url(oblozhka/arka-4288.jpg)}
+html.ob3 .arka{background-image:url(oblozhka/arka-6540.jpg)}
+html.ob4 .arka{background-image:url(oblozhka/arka-2852.jpg)}
+html.ob5 .arka{background-image:url(oblozhka/arka-3647.jpg)}
+html.ob-arka .hero{background:#0c0b0a radial-gradient(60% 70% at 78% 50%,rgba(201,162,101,.16),rgba(0,0,0,0) 70%)}
+html.ob-arka .hero:before{display:none}
+html.ob-arka .seal{display:none}
+html.ob-arka .arka{display:block;position:absolute;z-index:1;margin:0;top:112px;bottom:46px;right:max(32px,calc((100vw - 1180px)/2 + 32px));aspect-ratio:.72;
+ background-color:#1a1612;background-position:center top;background-size:cover;background-repeat:no-repeat;border-radius:240px 240px 18px 18px;border:1.5px solid #c9a265;
+ box-shadow:0 0 0 7px rgba(201,162,101,.13),0 34px 70px rgba(0,0,0,.55)}
+html.ob-arka .arka figcaption{position:absolute;left:12px;right:12px;bottom:12px;padding:12px 16px;border-radius:12px;background:rgba(18,14,10,.62);
+ -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font-family:Lora,serif;font-size:21px;line-height:1.2;color:#f3e6cf}
+html.ob-arka .arka figcaption span{display:block;font-family:Montserrat,sans-serif;font-size:12px;letter-spacing:.04em;color:#d9c6a5;margin-top:4px}
+html.ob-arka .hero .wrap{z-index:2}
+@media(max-width:1150px) and (min-width:901px){html.ob-arka .arka{top:140px;bottom:70px}html.ob-arka .hero h1,html.ob-arka .hero p{max-width:calc(100vw - 560px)}}
+@media(max-width:900px){
+ html.ob1 .hero{background-image:url(oblozhka/fon-4288-m.jpg)}
+ html.ob-arka .hero{min-height:0;flex-direction:column;align-items:stretch;padding:86px 0 50px;background:#0c0b0a}
+ html.ob-arka .arka{position:relative;inset:auto;width:auto;margin:0 22px 30px;border-radius:calc(50vw - 22px) calc(50vw - 22px) 16px 16px}
+ html.ob-arka .hero .intro{width:62vw}
+}
+/* плашка выбора (видна только по ссылке с ?oblozhka=) */
+.ob-plashka{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:6px;padding:8px 10px;border-radius:40px;
+ background:rgba(18,14,10,.88);border:1px solid #c9a265;font:500 12px Montserrat,sans-serif;color:#efe3cf;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.ob-plashka a{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;color:#efe3cf;text-decoration:none;border:1px solid #6d5a40}
+.ob-plashka a.on{background:var(--gold,#d9b06a);color:#241b10;border-color:transparent}
+html.ob1 .seal{display:none}
+@media(min-width:901px){html.ob-arka .hero{min-height:840px}html.ob-arka .arka{top:104px;bottom:40px}}
