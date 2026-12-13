@@ -1,0 +1,50 @@
+/* 13.12 Блок «Работы» (фото и видео от Марины 12.12), фото мастера, первый экран с портретом. Стиль варианта 1: Lora, золотые рамки */
+.raboty{background:#f8f2ea;color:var(--ink);padding:96px 0;border-top:1.5px solid #c9a265}
+.raboty .small{color:#8c6f50}
+.raboty h2{font-size:clamp(36px,4.2vw,56px);margin:14px 0 18px;max-width:900px}
+.raboty .lead{font-family:Lora,serif;font-size:17px;color:#4a3d31;max-width:620px;margin-bottom:44px}
+.kejs{margin:0 0 56px}
+.kh{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.kh i{font-style:normal;display:inline-block;background:var(--gold,#d9b06a);color:#241b10;border-radius:30px;padding:7px 18px;font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.kh h3{font-family:Lora,serif;font-weight:500;font-size:30px;line-height:1.15;color:#1d1814}
+.ryad{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;align-items:start}
+.ryad figure{margin:0}
+.ryad img,.ryad video{display:block;width:100%;border-radius:16px;border:1.5px solid #c9a265;box-shadow:0 0 0 5px rgba(201,162,101,.12);background:#efe6da}
+.ryad img{height:auto;aspect-ratio:3/4;object-fit:cover;cursor:zoom-in;transition:transform .35s,box-shadow .35s}
+.ryad img:hover{transform:translateY(-4px);box-shadow:0 0 0 5px rgba(201,162,101,.25),0 18px 34px rgba(60,40,15,.18)}
+.ryad .celo img{aspect-ratio:auto;object-fit:contain;background:#fff}
+.ryad video{height:auto;background:#000}
+.ryad figcaption{font-family:Lora,serif;font-style:italic;font-size:15px;color:#4a3d31;margin-top:10px;text-align:center}
+.otzyvy .ryad{grid-template-columns:repeat(auto-fill,minmax(260px,320px))}
+.raboty .more{font-family:Lora,serif;font-size:16px;color:#4a3d31;margin-top:20px}
+.raboty .more a{color:#8f5f16}
+a.see{display:inline-block;margin:16px 0 0 4px;font-family:Lora,serif;font-style:italic;font-size:16px;color:#8f5f16;text-decoration:none;border-bottom:1px solid #c9a265}
+a.see:after{content:" ↓"}
+/* просмотр крупно */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(10,8,6,.92);display:flex;align-items:center;justify-content:center;padding:4vh 4vw;cursor:zoom-out;animation:lbIn .25s ease}
+.lb img{max-width:100%;max-height:86vh;border-radius:12px;border:1.5px solid #c9a265}
+.lb p{position:absolute;bottom:2.5vh;left:0;right:0;text-align:center;font-family:Lora,serif;font-style:italic;color:#efe3cf}
+.lb button{position:absolute;top:14px;right:18px;background:none;border:0;color:#efe3cf;font-size:34px;line-height:1;cursor:pointer}
+@keyframes lbIn{from{opacity:0}to{opacity:1}}
+/* о мастере с фото */
+.about.s-foto{grid-template-columns:.8fr 1.3fr}
+.about.s-foto .principles{grid-column:1/-1}
+.master{margin:0}
+.master img{display:block;width:100%;height:auto;border-radius:16px;border:1.5px solid #c9a265;box-shadow:0 0 0 5px rgba(201,162,101,.12)}
+/* первый экран: портрет Марины */
+.hero{background:#000 url(hero-marina.jpg) 85% top/cover no-repeat}
+@media(max-width:900px){
+ .raboty{padding:70px 0}
+ .raboty .lead{margin-bottom:30px}
+ .kh h3{font-size:24px}
+ .kh:after{content:"листайте →";font-family:Lora,serif;font-style:italic;font-size:14px;color:#8c6f50;margin-left:auto}
+ .ryad,.otzyvy .ryad{display:flex;align-items:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -22px;padding:6px 22px 14px;-webkit-overflow-scrolling:touch}
+ .ryad figure{flex:0 0 74vw;scroll-snap-align:center}
+ .ryad .vid-r{flex-basis:66vw}
+ .ryad img:hover{transform:none}
+ .about.s-foto{grid-template-columns:1fr}
+ .master img{max-width:420px;margin:auto}
+ .hero{min-height:0;background:#000 url(hero-marina-m.jpg) center top/100% auto no-repeat;align-items:flex-end;padding:92vw 0 50px}
+ .hero:before{background:linear-gradient(180deg,rgba(0,0,0,.55) 0,rgba(0,0,0,0) 20%)}
+}
+@media(prefers-reduced-motion:reduce){.ryad img,.lb{transition:none;animation:none}}
